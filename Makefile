@@ -1,15 +1,16 @@
-MPICC   = mpicc
+MPICC = mpicc
 
 MPI_TARGETS = poly csr
 
 all: $(MPI_TARGETS)
 
-csr : ./Ex_2/ex_2
+
+
+poly : ./Ex_1/ex_1.c
 	$(MPICC) -o ./ex_1 ./Ex_1/ex_1.c
 
-poly : ./Ex_2/ex_2.c
+csr : ./Ex_2/ex_2.c
 	$(MPICC) -o ./ex_2 ./Ex_2/ex_2.c
-
 
 ###################################
 # RUN MPI
@@ -30,11 +31,10 @@ run-all: run-poly run-csr
 ###################################
 
 clean:
-	rm -f ./*.o
+	rm -f ./ex_*
 
 clean-plots:
 	rm -f ./*.png
 
-clean-all: clean clean-plots
 
-.PHONY: all run-all clean clean-all clean-plots
+.PHONY: all run-all clean clean-plots

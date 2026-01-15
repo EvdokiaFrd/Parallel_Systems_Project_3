@@ -1,3 +1,4 @@
-[RESULT] n = 10000 procs = 1, send = 0.000000, compute = 0.141951, receive = 0.000022, total = 0.141973
-[RESULT] n = 10000 procs = 2, send = 0.000106, compute = 0.077262, receive = 0.000163, total = 0.077530
-[RESULT] n = 10000 procs = 4, send = 0.000134, compute = 0.041010, receive = 0.023289, total = 0.064433
+[RESULT] n = 10000 procs = 1, send = 0.000000, compute = 0.136222, receive = 0.000021, total = 0.136243
+[RESULT] n = 10000 procs = 2, send = 0.000098, compute = 0.078653, receive = 0.000129, total = 0.078880
+[RESULT] n = 10000 procs = 4, send = 0.000109, compute = 0.062197, receive = 0.000114, total = 0.062420
+[RESULT] n = 10000 procs = 8, send = 0.000444, compute = 0.031168, receive = 0.000266, total = 0.031877
