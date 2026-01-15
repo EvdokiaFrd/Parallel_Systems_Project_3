@@ -175,29 +175,50 @@ void transform_to_CSR(int **matrix, int* A, int* JA, int* IA, long row) {
 }
 
 
+                                                                                                                                                                                                                          
 int* multiply_CSR_serial(int* A, int* JA, int* IA, int* vector, long row) {
-    int* result = malloc(row * sizeof(int));
+
+    
+    int* result = malloc(row * sizeof(int));            // allocate result vector
+
     for (long i = 0; i < row; i++) {
+
         result[i] = 0;
-        for (long j = IA[i]; j < IA[i + 1]; j++)
+
+       
+        for (long j = IA[i]; j < IA[i + 1]; j++) {      // multiply non-zero elements of row i
             result[i] += A[j] * vector[JA[j]];
+        }
     }
+
     return result;
 }
 
-void multiply_dense_local(int **matrix, int *vector, int *local_result, int start_row, int local_rows, int row) {
+void multiply_dense_local(int *local_matrix, int *vector, int *local_result, int local_rows,int row){
+    
     for(int i = 0; i < local_rows; i++){
+
         local_result[i] = 0;
         for(int j = 0; j < row; j++){
-            local_result[i] += matrix[start_row + i][j] * vector[j];
+
+            local_result[i] += local_matrix[i * row + j] * vector[j];
         }
     }
 }
 
+
+
+
 void multiply_CSR_local(int* localA, int* localJA, int* localIA, int* vector, int* local_result, int local_rows) {
+    
     for (int i = 0; i < local_rows; i++) {
+        
         local_result[                                                                                                                                                                                                                                                  i] = 0;
-        for (int j = localIA[i]; j < localIA[i + 1]; j++)
+        for (int j = localIA[i]; j < localIA[i + 1]; j++){          // multiply non-zero elements of local row i
             local_result[i] += localA[j] * vector[localJA[j]];
+        }
+            
     }
 }
+
+
