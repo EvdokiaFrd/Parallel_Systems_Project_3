@@ -13,7 +13,7 @@ csr : ./Ex_2/ex_2.c
 	$(MPICC) -o ./ex_2 ./Ex_2/ex_2.c
 
 ###################################
-# RUN MPI
+# RUN MPI					      #
 ###################################
 
 run-poly:
@@ -26,15 +26,11 @@ run-csr:
 run-all: run-poly run-csr
 
 
-###################################
-# CLEAN
+################################### 
+# CLEAN                           #
 ###################################
 
 clean:
 	rm -f ./ex_*
 
-clean-plots:
-	rm -f ./*.png
-
-
-.PHONY: all run-all clean clean-plots
+.PHONY: all run-all clean 

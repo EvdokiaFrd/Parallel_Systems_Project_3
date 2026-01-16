@@ -1,19 +1,320 @@
 hwloc/linux: Ignoring PCI device with non-16bit domain.
 Pass --enable-32bits-pci-domain to configure to support such devices
 (warning: it would break the library ABI, don't enable unless really needed).
-[RESULT] const = 0.003961, commun = 0.002197, CSR = 0.014315, total_CSR = 0.020473, t_with_desnse = 0.034046, serial = 0.014193, rows = 1000, sparsity = 0, loops = 10, procs = 1
+[RESULT] const = 0.004119, commun = 0.002164, CSR = 0.014472, total_CSR = 0.020755, t_with_desnse = 0.034374, serial = 0.014482, rows = 1000, sparsity = 0, loops = 10, procs = 1
 hwloc/linux: Ignoring PCI device with non-16bit domain.
 Pass --enable-32bits-pci-domain to configure to support such devices
 (warning: it would break the library ABI, don't enable unless really needed).
-[RESULT] const = 0.004643, commun = 0.002399, CSR = 0.008504, total_CSR = 0.015546, t_with_desnse = 0.023634, serial = 0.015964, rows = 1000, sparsity = 0, loops = 10, procs = 2
+[RESULT] const = 0.004507, commun = 0.002446, CSR = 0.008307, total_CSR = 0.015260, t_with_desnse = 0.023120, serial = 0.015746, rows = 1000, sparsity = 0, loops = 10, procs = 2
 hwloc/linux: Ignoring PCI device with non-16bit domain.
 Pass --enable-32bits-pci-domain to configure to support such devices
 (warning: it would break the library ABI, don't enable unless really needed).
-[RESULT] const = 0.004604, commun = 0.003162, CSR = 0.006793, total_CSR = 0.014559, t_with_desnse = 0.021686, serial = 0.015703, rows = 1000, sparsity = 0, loops = 10, procs = 4
+[RESULT] const = 0.007202, commun = 0.003029, CSR = 0.008092, total_CSR = 0.018323, t_with_desnse = 0.026326, serial = 0.021400, rows = 1000, sparsity = 0, loops = 10, procs = 4
 hwloc/linux: Ignoring PCI device with non-16bit domain.
 Pass --enable-32bits-pci-domain to configure to support such devices
 (warning: it would break the library ABI, don't enable unless really needed).
-[RESULT] const = 0.007235, commun = 0.003470, CSR = 0.004220, total_CSR = 0.014925, t_with_desnse = 0.018803, serial = 0.018163, rows = 1000, sparsity = 0, loops = 10, procs = 8
+[RESULT] const = 0.007598, commun = 0.003712, CSR = 0.004489, total_CSR = 0.015799, t_with_desnse = 0.019879, serial = 0.023100, rows = 1000, sparsity = 0, loops = 10, procs = 8
 hwloc/linux: Ignoring PCI device with non-16bit domain.
 Pass --enable-32bits-pci-domain to configure to support such devices
 (warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.003984, commun = 0.002233, CSR = 0.029565, total_CSR = 0.035783, t_with_desnse = 0.064985, serial = 0.030123, rows = 1000, sparsity = 0, loops = 20, procs = 1
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.004483, commun = 0.002334, CSR = 0.016199, total_CSR = 0.023016, t_with_desnse = 0.038573, serial = 0.031709, rows = 1000, sparsity = 0, loops = 20, procs = 2
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.007253, commun = 0.003211, CSR = 0.016169, total_CSR = 0.026633, t_with_desnse = 0.043792, serial = 0.039236, rows = 1000, sparsity = 0, loops = 20, procs = 4
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.006793, commun = 0.003828, CSR = 0.008834, total_CSR = 0.019454, t_with_desnse = 0.027686, serial = 0.037907, rows = 1000, sparsity = 0, loops = 20, procs = 8
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.005217, commun = 0.001689, CSR = 0.011808, total_CSR = 0.018714, t_with_desnse = 0.032997, serial = 0.011838, rows = 1000, sparsity = 25, loops = 10, procs = 1
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.005910, commun = 0.001950, CSR = 0.006453, total_CSR = 0.014313, t_with_desnse = 0.022625, serial = 0.015139, rows = 1000, sparsity = 25, loops = 10, procs = 2
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.008262, commun = 0.002417, CSR = 0.005977, total_CSR = 0.016656, t_with_desnse = 0.023908, serial = 0.012724, rows = 1000, sparsity = 25, loops = 10, procs = 4
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.005976, commun = 0.002693, CSR = 0.002710, total_CSR = 0.011379, t_with_desnse = 0.015008, serial = 0.012523, rows = 1000, sparsity = 25, loops = 10, procs = 8
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.005587, commun = 0.001771, CSR = 0.023708, total_CSR = 0.031066, t_with_desnse = 0.060350, serial = 0.023749, rows = 1000, sparsity = 25, loops = 20, procs = 1
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.005995, commun = 0.002110, CSR = 0.012901, total_CSR = 0.021006, t_with_desnse = 0.036762, serial = 0.024988, rows = 1000, sparsity = 25, loops = 20, procs = 2
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.006444, commun = 0.002527, CSR = 0.012587, total_CSR = 0.021558, t_with_desnse = 0.036590, serial = 0.024656, rows = 1000, sparsity = 25, loops = 20, procs = 4
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.009468, commun = 0.002829, CSR = 0.006880, total_CSR = 0.019176, t_with_desnse = 0.027810, serial = 0.035956, rows = 1000, sparsity = 25, loops = 20, procs = 8
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.007207, commun = 0.001476, CSR = 0.010000, total_CSR = 0.018684, t_with_desnse = 0.034293, serial = 0.009804, rows = 1000, sparsity = 50, loops = 10, procs = 1
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.007255, commun = 0.001612, CSR = 0.005043, total_CSR = 0.013910, t_with_desnse = 0.022395, serial = 0.009610, rows = 1000, sparsity = 50, loops = 10, procs = 2
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.007835, commun = 0.002041, CSR = 0.005221, total_CSR = 0.015097, t_with_desnse = 0.023208, serial = 0.010425, rows = 1000, sparsity = 50, loops = 10, procs = 4
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.010177, commun = 0.002341, CSR = 0.002394, total_CSR = 0.014912, t_with_desnse = 0.019254, serial = 0.012476, rows = 1000, sparsity = 50, loops = 10, procs = 8
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.007058, commun = 0.001434, CSR = 0.018636, total_CSR = 0.027128, t_with_desnse = 0.056877, serial = 0.018839, rows = 1000, sparsity = 50, loops = 20, procs = 1
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.007092, commun = 0.001532, CSR = 0.009986, total_CSR = 0.018610, t_with_desnse = 0.034194, serial = 0.019170, rows = 1000, sparsity = 50, loops = 20, procs = 2
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.008951, commun = 0.002244, CSR = 0.011430, total_CSR = 0.022625, t_with_desnse = 0.039414, serial = 0.021323, rows = 1000, sparsity = 50, loops = 20, procs = 4
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.011646, commun = 0.002218, CSR = 0.005112, total_CSR = 0.018976, t_with_desnse = 0.026739, serial = 0.021004, rows = 1000, sparsity = 50, loops = 20, procs = 8
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.005936, commun = 0.001113, CSR = 0.007489, total_CSR = 0.014538, t_with_desnse = 0.029901, serial = 0.007408, rows = 1000, sparsity = 75, loops = 10, procs = 1
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.006415, commun = 0.001158, CSR = 0.003870, total_CSR = 0.011444, t_with_desnse = 0.019324, serial = 0.007500, rows = 1000, sparsity = 75, loops = 10, procs = 2
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.009683, commun = 0.001417, CSR = 0.003594, total_CSR = 0.014693, t_with_desnse = 0.022150, serial = 0.011670, rows = 1000, sparsity = 75, loops = 10, procs = 4
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.010887, commun = 0.001842, CSR = 0.002557, total_CSR = 0.015285, t_with_desnse = 0.020446, serial = 0.013957, rows = 1000, sparsity = 75, loops = 10, procs = 8
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.006317, commun = 0.001194, CSR = 0.015485, total_CSR = 0.022995, t_with_desnse = 0.053510, serial = 0.014946, rows = 1000, sparsity = 75, loops = 20, procs = 1
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.006575, commun = 0.001302, CSR = 0.008241, total_CSR = 0.016117, t_with_desnse = 0.032390, serial = 0.015649, rows = 1000, sparsity = 75, loops = 20, procs = 2
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.009607, commun = 0.001775, CSR = 0.007787, total_CSR = 0.019168, t_with_desnse = 0.035144, serial = 0.021116, rows = 1000, sparsity = 75, loops = 20, procs = 4
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.007527, commun = 0.002010, CSR = 0.004555, total_CSR = 0.014092, t_with_desnse = 0.022403, serial = 0.015390, rows = 1000, sparsity = 75, loops = 20, procs = 8
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.005266, commun = 0.000919, CSR = 0.005771, total_CSR = 0.011956, t_with_desnse = 0.026733, serial = 0.005861, rows = 1000, sparsity = 99, loops = 10, procs = 1
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.005379, commun = 0.001185, CSR = 0.003194, total_CSR = 0.009758, t_with_desnse = 0.017878, serial = 0.005937, rows = 1000, sparsity = 99, loops = 10, procs = 2
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.008497, commun = 0.001249, CSR = 0.003038, total_CSR = 0.012784, t_with_desnse = 0.020623, serial = 0.006652, rows = 1000, sparsity = 99, loops = 10, procs = 4
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.008834, commun = 0.001571, CSR = 0.001709, total_CSR = 0.012115, t_with_desnse = 0.016840, serial = 0.009047, rows = 1000, sparsity = 99, loops = 10, procs = 8
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.005056, commun = 0.000835, CSR = 0.011756, total_CSR = 0.017648, t_with_desnse = 0.048175, serial = 0.011592, rows = 1000, sparsity = 99, loops = 20, procs = 1
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.005220, commun = 0.001053, CSR = 0.006111, total_CSR = 0.012384, t_with_desnse = 0.028085, serial = 0.011847, rows = 1000, sparsity = 99, loops = 20, procs = 2
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.005602, commun = 0.001305, CSR = 0.005701, total_CSR = 0.012608, t_with_desnse = 0.027326, serial = 0.011845, rows = 1000, sparsity = 99, loops = 20, procs = 4
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.009265, commun = 0.001568, CSR = 0.003786, total_CSR = 0.014619, t_with_desnse = 0.023865, serial = 0.023750, rows = 1000, sparsity = 99, loops = 20, procs = 8
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.463492, commun = 0.246300, CSR = 1.758858, total_CSR = 2.468650, t_with_desnse = 4.056807, serial = 1.697404, rows = 10000, sparsity = 0, loops = 10, procs = 1
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.507194, commun = 0.258117, CSR = 0.916347, total_CSR = 1.681658, t_with_desnse = 2.520515, serial = 1.710123, rows = 10000, sparsity = 0, loops = 10, procs = 2
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.535190, commun = 0.327260, CSR = 0.935065, total_CSR = 1.797515, t_with_desnse = 2.679547, serial = 1.784358, rows = 10000, sparsity = 0, loops = 10, procs = 4
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.912813, commun = 0.407413, CSR = 0.519244, total_CSR = 1.839470, t_with_desnse = 2.328010, serial = 1.818644, rows = 10000, sparsity = 0, loops = 10, procs = 8
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.465340, commun = 0.245453, CSR = 3.567263, total_CSR = 4.278056, t_with_desnse = 7.487648, serial = 3.211497, rows = 10000, sparsity = 0, loops = 20, procs = 1
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.496470, commun = 0.255532, CSR = 1.826255, total_CSR = 2.578257, t_with_desnse = 4.174395, serial = 3.287000, rows = 10000, sparsity = 0, loops = 20, procs = 2
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.504731, commun = 0.313427, CSR = 1.762027, total_CSR = 2.580185, t_with_desnse = 4.251440, serial = 3.415641, rows = 10000, sparsity = 0, loops = 20, procs = 4
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.752415, commun = 0.383208, CSR = 1.033933, total_CSR = 2.169556, t_with_desnse = 3.113380, serial = 3.539201, rows = 10000, sparsity = 0, loops = 20, procs = 8
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.612338, commun = 0.179609, CSR = 1.338868, total_CSR = 2.130815, t_with_desnse = 3.673198, serial = 1.241310, rows = 10000, sparsity = 25, loops = 10, procs = 1
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.653041, commun = 0.200582, CSR = 0.687185, total_CSR = 1.540809, t_with_desnse = 2.347564, serial = 1.333628, rows = 10000, sparsity = 25, loops = 10, procs = 2
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.974272, commun = 0.246553, CSR = 0.706897, total_CSR = 1.927722, t_with_desnse = 2.746134, serial = 1.326042, rows = 10000, sparsity = 25, loops = 10, procs = 4
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 1.106254, commun = 0.300955, CSR = 0.402627, total_CSR = 1.809836, t_with_desnse = 2.291257, serial = 1.482881, rows = 10000, sparsity = 25, loops = 10, procs = 8
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.595612, commun = 0.175807, CSR = 2.700625, total_CSR = 3.472044, t_with_desnse = 6.535779, serial = 2.482386, rows = 10000, sparsity = 25, loops = 20, procs = 1
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.650592, commun = 0.199965, CSR = 1.386179, total_CSR = 2.236737, t_with_desnse = 3.813459, serial = 2.494611, rows = 10000, sparsity = 25, loops = 20, procs = 2
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.972268, commun = 0.242582, CSR = 1.323930, total_CSR = 2.538781, t_with_desnse = 4.190484, serial = 2.665903, rows = 10000, sparsity = 25, loops = 20, procs = 4
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 1.079808, commun = 0.291388, CSR = 0.812613, total_CSR = 2.183810, t_with_desnse = 3.122432, serial = 2.818495, rows = 10000, sparsity = 25, loops = 20, procs = 8
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.714076, commun = 0.137868, CSR = 1.038168, total_CSR = 1.890112, t_with_desnse = 3.423732, serial = 0.962736, rows = 10000, sparsity = 50, loops = 10, procs = 1
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.765094, commun = 0.155804, CSR = 0.528710, total_CSR = 1.449608, t_with_desnse = 2.236036, serial = 0.976693, rows = 10000, sparsity = 50, loops = 10, procs = 2
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 1.132159, commun = 0.184676, CSR = 0.541385, total_CSR = 1.858220, t_with_desnse = 2.678709, serial = 1.038139, rows = 10000, sparsity = 50, loops = 10, procs = 4
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 1.262326, commun = 0.223892, CSR = 0.312113, total_CSR = 1.798331, t_with_desnse = 2.301308, serial = 1.084414, rows = 10000, sparsity = 50, loops = 10, procs = 8
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.716733, commun = 0.139211, CSR = 2.089260, total_CSR = 2.945204, t_with_desnse = 6.062330, serial = 1.928716, rows = 10000, sparsity = 50, loops = 20, procs = 1
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.773529, commun = 0.160408, CSR = 1.068158, total_CSR = 2.002094, t_with_desnse = 3.613420, serial = 1.950390, rows = 10000, sparsity = 50, loops = 20, procs = 2
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.819802, commun = 0.188690, CSR = 1.041978, total_CSR = 2.050469, t_with_desnse = 3.720708, serial = 2.046393, rows = 10000, sparsity = 50, loops = 20, procs = 4
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 1.253837, commun = 0.227893, CSR = 0.609508, total_CSR = 2.091238, t_with_desnse = 3.028195, serial = 2.150748, rows = 10000, sparsity = 50, loops = 20, procs = 8
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.658071, commun = 0.106865, CSR = 0.812560, total_CSR = 1.577496, t_with_desnse = 3.119590, serial = 0.748986, rows = 10000, sparsity = 75, loops = 10, procs = 1
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.709681, commun = 0.120035, CSR = 0.416984, total_CSR = 1.246700, t_with_desnse = 2.031102, serial = 0.761695, rows = 10000, sparsity = 75, loops = 10, procs = 2
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 1.061513, commun = 0.147478, CSR = 0.403615, total_CSR = 1.612606, t_with_desnse = 2.424174, serial = 0.814100, rows = 10000, sparsity = 75, loops = 10, procs = 4
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.845592, commun = 0.182188, CSR = 0.229469, total_CSR = 1.257249, t_with_desnse = 1.722382, serial = 0.835018, rows = 10000, sparsity = 75, loops = 10, procs = 8
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.661970, commun = 0.107116, CSR = 1.622298, total_CSR = 2.391384, t_with_desnse = 5.438527, serial = 1.501896, rows = 10000, sparsity = 75, loops = 20, procs = 1
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.720385, commun = 0.123732, CSR = 0.838641, total_CSR = 1.682758, t_with_desnse = 3.262964, serial = 1.554090, rows = 10000, sparsity = 75, loops = 20, procs = 2
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 1.076476, commun = 0.152240, CSR = 0.858249, total_CSR = 2.086965, t_with_desnse = 3.819416, serial = 1.641371, rows = 10000, sparsity = 75, loops = 20, procs = 4
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 1.207333, commun = 0.182552, CSR = 0.493390, total_CSR = 1.883275, t_with_desnse = 2.877784, serial = 1.684777, rows = 10000, sparsity = 75, loops = 20, procs = 8
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.530823, commun = 0.085448, CSR = 0.640521, total_CSR = 1.256792, t_with_desnse = 2.866186, serial = 0.593500, rows = 10000, sparsity = 99, loops = 10, procs = 1
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.569876, commun = 0.095864, CSR = 0.329754, total_CSR = 0.995493, t_with_desnse = 1.780948, serial = 0.723536, rows = 10000, sparsity = 99, loops = 10, procs = 2
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.909967, commun = 0.118671, CSR = 0.322335, total_CSR = 1.350974, t_with_desnse = 2.193474, serial = 0.636996, rows = 10000, sparsity = 99, loops = 10, procs = 4
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.757199, commun = 0.144117, CSR = 0.193196, total_CSR = 1.094512, t_with_desnse = 1.547481, serial = 0.673031, rows = 10000, sparsity = 99, loops = 10, procs = 8
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.555132, commun = 0.086783, CSR = 1.328977, total_CSR = 1.970892, t_with_desnse = 5.075002, serial = 1.201562, rows = 10000, sparsity = 99, loops = 20, procs = 1
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.585187, commun = 0.096791, CSR = 0.665474, total_CSR = 1.347452, t_with_desnse = 2.936333, serial = 1.221084, rows = 10000, sparsity = 99, loops = 20, procs = 2
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.595973, commun = 0.121895, CSR = 0.637311, total_CSR = 1.355179, t_with_desnse = 3.009024, serial = 1.293582, rows = 10000, sparsity = 99, loops = 20, procs = 4
+hwloc/linux: Ignoring PCI device with non-16bit domain.
+Pass --enable-32bits-pci-domain to configure to support such devices
+(warning: it would break the library ABI, don't enable unless really needed).
+[RESULT] const = 0.836263, commun = 0.138245, CSR = 0.378807, total_CSR = 1.353315, t_with_desnse = 2.289175, serial = 1.322359, rows = 10000, sparsity = 99, loops = 20, procs = 8
